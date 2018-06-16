@@ -6,6 +6,7 @@ As an overview, here I provide a link list for the topic around ECC and as well 
 Linklist:
 
 * RSA vs ECC http://page.mi.fu-berlin.de/rhschulz/Krypto/RSA_or_ECC.pdf
+* What's the difference between RSA and Diffie-Hellman https://crypto.stackexchange.com/questions/42180/whats-the-difference-between-rsa-and-diffie-hellman
 * Can Elliptic Curve Cryptography be Trusted? A Brief Analysis of the Security of a Popular Cryptosystem? https://www.isaca.org/Journal/archives/2016/volume-3/Pages/can-elliptic-curve-cryptography-be-trusted.aspx
 * ECC in .NET and .NET core example in action https://msdn.microsoft.com/de-de/library/system.security.cryptography.ecdiffiehellmancng(v=vs.110).aspx
 * How does Diffie-Hellmann key exchange work (Quick start) in German- https://www.youtube.com/watch?v=_E0SGl7aN70 
